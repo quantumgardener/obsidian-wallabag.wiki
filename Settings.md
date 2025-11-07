@@ -1,5 +1,7 @@
 There are various settings under the plugin settings you can use to personalize your workflow, here are some important ones organised by section.
 
+## Required settings
+
 | Setting                                                | Description                                                                                                                                                     | Default                                                                |
 | :----------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------- |
 | Server URL                                             | The full URL to your server. For most this is https://app.wallabag.it | `https://app.wallabag.it`|

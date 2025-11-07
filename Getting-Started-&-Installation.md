@@ -7,7 +7,7 @@ To get started with this plugin you will need to:
 ## Pre-requisites
 This plugin assumes you are running [Obsidian](https://obsidian.md) and have an active [Wallabag](https://wallabag.it) account.
 
-## Add the plugin to your Obsidian vault
+## 1. Add the plugin to your Obsidian vault
 ### Within Obsidian
 
 ~~Search for `Wallabag` in the list of Community Plugins and install as you would any of the [Community plugins](https://help.obsidian.md/community-plugins).~~
@@ -32,7 +32,7 @@ After installing and enabling the plugin first you need to authenticate yourself
 
 The `Client ID` and `Client secret` come from your server account. Wallabag's [iOS Setup guide](https://doc.wallabag.org/en/apps/ios.html) will show you how. The process are the same for iOS or the desktop.
 
-## 3. Setup and use
+## 2. Setup and use
 
 This plugin fulfills a quite straightforward purpose; it syncs Wallabag articles and creates notes from them in various possible formats.
 

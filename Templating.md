@@ -2,7 +2,7 @@ Templating defines how the Wallabag article displays as an Obsidian note.
 
 By default this plugin offers two builtin templates; one for inserting the content of the article as a note and one for creating a note with a link to the exported PDF, when the option is enabled. Both the templates include link to the original articles, a link to the Wallabag item and tags. 
 
-#### Default note template
+## Default note template
 
 ```
 ---
@@ -15,7 +15,7 @@ tags: {{tags}}
 
 This template displays any tags you have configured in the setup, the article title as a level 2 heading, with links to both the original article and Wallabag copy, followed by the content of the article itself.
 
-#### Default PDF template
+## Default PDF template
 
 ```
 ---
@@ -26,17 +26,17 @@ tags: {{tags}}
 PDF: [[{{pdf_link}}]]
 ```
 
-The default PDF template is almost identical to the [[#Default note template]] except it has a link to the downloaded PDF instead of embedding the article content in the note.
+The default PDF template is almost identical to the [Default note template](#default-note-template) except it has a link to the downloaded PDF instead of embedding the article content in the note.
 
 ## Custom templates
 
-You can use a custom template for greater control over your Obsidian note layout. Each of the variables listed below can occur anywhere in your template file, even more than once. The template is nothing more than a dedicated Markdown note in your Obsidian vault. For it to be used, you will need to set `Article Note Template` (see [[#Settings]] above).
+You can use a custom template for greater control over your Obsidian note layout. Each of the variables listed below can occur anywhere in your template file, even more than once. The template is nothing more than a dedicated Markdown note in your Obsidian vault. For it to be used, you will need to set `Article Note Template` (see [[Settings]]).
 
 You can use a custom template, in that case plugin will pass the following variables. Within your template, surround each variable with `{{` and `}}`, eg. `{{id}}` or `{{content}}`.
 
 | Variable            | Description                                                                                                        |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------- |
-| `id`                | Wallabag ID of the article (see [[#ID is a special variable]])                                                     |
+| `id`                | Wallabag ID of the article (see [ID Is a Special Variable](#id-is-a-special-variable) below)                                                    |
 | `article_title`     | Title of the article                                                                                               |
 | `authors`           | Display publishers/authors on a single line.                                                                       |
 | `authors_list`      | Display publishers/authors as a list. Both options are the same.                                                   |
@@ -59,7 +59,7 @@ You can use a custom template, in that case plugin will pass the following varia
 
 ### ID is a special variable
 
-If you want to make use of any of the additional plugin [[#Commands]], you **must** have `{{id}}` in your template as an Obsidian property. The ID makes the connection between the Wallabag article and your Obsidian note.
+If you want to make use of any of the additional plugin [[Commands]], you **must** have `{{id}}` in your template as an Obsidian property. The ID makes the connection between the Wallabag article and your Obsidian note.
 
 Once synced, `https://app.wallabag.it/view/27659680` is linked to an Obsidian note with the same value.
 

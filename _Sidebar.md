@@ -2,4 +2,4 @@
 
 [[Getting Started & Installation]]
 
-[[Setup and Use]]
+[Settings and Use](Settings)

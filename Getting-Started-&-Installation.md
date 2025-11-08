@@ -17,7 +17,7 @@ Awaiting community plugin approval.
 ### Manually
 
 - You need Obsidian v1.0.0+ for latest version of plugin.
-- Get the [Latest release of the plugin](https://github.com/huseyz/obsidian-wallabag/releases/latest).
+- Get the [Latest release of the plugin](https://github.com/quantumgardener/obsidian-wallabag/releases/latest).
 - Create a directory for the plugin under you plugins folder, e.g. `[VAULT]/.obsidian/plugins/obsidian-wallabag`.
 - Put the release files under that folder.
 - Close and reopen Obsidian.

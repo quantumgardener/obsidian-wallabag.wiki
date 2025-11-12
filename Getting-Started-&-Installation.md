@@ -23,7 +23,7 @@ Awaiting community plugin approval.
 - Close and reopen Obsidian.
 - Make sure Safe Mode is off and the plugins is enabled.
 
-After installing and enabling the plugin first you need to authenticate yourself with your [[Wallabag]] instance. Authentication requires:
+After installing and enabling the plugin first you need to authenticate yourself with your [Wallabag](https://wallabag.it) instance. Authentication requires:
 
 - `Client ID`
 - `Client secret`
